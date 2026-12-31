@@ -1,19 +1,21 @@
-# Hi, I'm [Luisa] 👋
+# Hi, I'm Luisa 👋
 
-I design and build **AI agent workflows** for financial operations — turning complex, multi-system back-office processes into reliable, human-in-the-loop automation.
+I design and build **AI agent workflows** for general coordination work — turning repetitive, multi-step processes into reliable, human-in-the-loop automation.
 
 ## What I Do
 
-- **Agent skill architecture** — decomposing real business workflows into structured, decision-tree instructions for LLM agents
-- **Guardrail design** — building compliance, safety, and PII rules directly into the agent so nothing is sent, overwritten, or guessed without approval
-- **Pipeline design** — connecting discrete skills into a full workflow (scheduling → post-meeting → paperwork → oversight)
+- **Agent skill architecture** — breaking general workflows into structured, step-by-step, decision-tree instructions for LLM agents
+- **Guardrail design** — writing safety rules directly into each skill so nothing is sent, overwritten, or guessed without human approval
+- **Workflow design** — linking small, reusable skills into a clear sequence: schedule, follow up, file, and check for gaps
 
 ## Repositories
 
 | Repo | Description |
 |------|-------------|
-| [ai-skills](https://github.com/LFEAI/ai-skills) | 11-skill agent pipeline for financial client operations |
+| [personal-ai-skills](https://github.com/LFEAI/personal-ai-skills) | Four reusable agent skills for general coordination: meeting confirmation, pending-item follow-up, document packet splitting, and open-activity oversight |
 
 ## Stack
 
-Claude / Anthropic Agent Skills · Python · Excel · Outlook · DocuSign · CRM systems   
+Agent Skills / Markdown · Claude / Anthropic · Python · Spreadsheets · Email & Calendar · Task systems
+
+> Personal, independent projects. All examples use fictitious, sample data only.
