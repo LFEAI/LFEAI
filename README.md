@@ -12,7 +12,7 @@ I design and build **AI agent workflows** for general coordination work — turn
 
 | Repo | Description |
 |------|-------------|
-| [personal-ai-skills](https://github.com/LFEAI/personal-ai-skills) | Four reusable agent skills for general coordination: meeting confirmation, pending-item follow-up, document packet splitting, and open-activity oversight |
+| [[agent-skills](https://github.com/LFEAI/agent-skills)) | Four reusable agent skills for general coordination: meeting confirmation, pending-item follow-up, document packet splitting, and open-activity oversight |
 
 ## Stack
 
